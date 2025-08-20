@@ -21,8 +21,8 @@ Docker-контейнеризованное приложение для упра
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <repository-url>
-cd <project-directory>
+git clone git@github.com:Kluyzh/tasks_CRUD.git
+cd tasks_CRUD
 ```
 
 2. Запустите сервисы:
